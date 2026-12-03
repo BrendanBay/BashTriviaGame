@@ -1,0 +1,9 @@
+# Category: Math
+# Format: Question|Choice A|Choice B|Choice C|Choice D|Correct letter
+What is 7 x 8?|54|56|64|48|B
+What is the square root of 144?|10|11|12|14|C
+How many sides does a hexagon have?|5|6|7|8|B
+What is 15% of 200?|15|20|30|35|C
+What is the value of pi rounded to two decimal places?|3.12|3.14|3.16|3.41|B
+Solve for x: 2x + 4 = 10|2|3|4|7|B
+What is 5+5|25|1|10|15|C

@@ -1,0 +1,8 @@
+# Category: Sports
+# Format: Question|Choice A|Choice B|Choice C|Choice D|Correct letter
+How many players does a basketball team have on the court at once?|4|5|6|7|B
+How many points is a touchdown worth in American football?|3|6|7|2|B
+In which sport would you perform a slam dunk?|Volleyball|Tennis|Basketball|Soccer|C
+How many holes are played in a standard round of golf?|9|12|18|24|C
+What city do the NBA's Thunder play in?|Tulsa|Dallas|Oklahoma City|Memphis|C
+How many innings are in a regulation MLB game?|7|8|9|10|C

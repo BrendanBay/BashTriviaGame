@@ -1,0 +1,8 @@
+# Category: History
+# Format: Question|Choice A|Choice B|Choice C|Choice D|Correct letter
+In what year did World War II end?|1918|1939|1945|1950|C
+Who was the first President of the United States?|Thomas Jefferson|George Washington|John Adams|Abraham Lincoln|B
+Which ancient civilization built the pyramids of Giza?|Romans|Greeks|Egyptians|Mayans|C
+In what year did Oklahoma become a state?|1889|1907|1912|1876|B
+Who wrote the Declaration of Independence?|Benjamin Franklin|James Madison|Thomas Jefferson|John Hancock|C
+The Berlin Wall fell in which year?|1989|1991|1975|1961|A

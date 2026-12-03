@@ -1,0 +1,8 @@
+# Category: Physics
+# Format: Question|Choice A|Choice B|Choice C|Choice D|Correct letter
+What is the SI unit of force?|Joule|Watt|Newton|Pascal|C
+Approximately how fast does light travel in a vacuum?|300,000 km/s|150,000 km/s|30,000 km/s|3,000 km/s|A
+What is the acceleration due to gravity on Earth (approx.)?|9.8 m/s^2|5.5 m/s^2|12.1 m/s^2|1.6 m/s^2|A
+Which particle has a negative charge?|Proton|Neutron|Electron|Photon|C
+What is the SI unit of electrical resistance?|Volt|Ampere|Ohm|Coulomb|C
+Who developed the three laws of motion?|Albert Einstein|Isaac Newton|Galileo Galilei|Nikola Tesla|B

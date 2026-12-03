@@ -1,0 +1,8 @@
+# Category: Geography
+# Format: Question|Choice A|Choice B|Choice C|Choice D|Correct letter
+What is the capital of Australia?|Sydney|Melbourne|Canberra|Perth|C
+Which is the largest ocean on Earth?|Atlantic|Indian|Arctic|Pacific|D
+What is the longest river in the world?|Amazon|Nile|Mississippi|Yangtze|B
+Which continent is Egypt in?|Asia|Africa|Europe|South America|B
+What is the capital of Oklahoma?|Tulsa|Norman|Oklahoma City|Lawton|C
+Mount Everest is located on the border of Nepal and which country?|India|China|Bhutan|Pakistan|B
